@@ -1,0 +1,13 @@
+# Tested on Python 3.12 (works on 3.10-3.12). Versions below are the minimum tested.
+pymupdf>=1.24
+numpy>=1.26
+scipy>=1.11
+pillow>=10.1
+reportlab>=4.0
+rapidocr-onnxruntime>=1.3.24
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+httpx>=0.27
+matplotlib>=3.8
+pytest>=8.0

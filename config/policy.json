@@ -1,0 +1,6 @@
+{
+  "tau_edge": 0.01,
+  "tau_node": 0.0286,
+  "calibrated_on": 40,
+  "alpha": 0.005
+}
