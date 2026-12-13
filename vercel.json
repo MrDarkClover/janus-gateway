@@ -1,0 +1,8 @@
+{
+"": "https://openapi.vercel.sh/vercel.json",
+"functions": {
+"janus/server.py": {
+  "maxDuration": 60
+}
+}
+}
